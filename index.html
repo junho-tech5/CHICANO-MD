@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071b16">
+  <title>CHICANO-MD • Pairing</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="top">
+      <div class="brand-mark">C</div>
+      <div><strong>CHICANO-MD</strong><span>WHATSAPP MULTI-DEVICE</span></div>
+      <span class="badge" id="status">Hors ligne</span>
+    </header>
+
+    <section class="card">
+      <p class="eyebrow">CONNEXION SÉCURISÉE</p>
+      <h1>Connecte ton WhatsApp</h1>
+      <p class="muted">Entre ton numéro au format international, sans le signe +. Exemple : 2250700000000.</p>
+
+      <form id="pairForm">
+        <label for="phone">Numéro WhatsApp</label>
+        <input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel"
+          placeholder="2250700000000" minlength="8" maxlength="15" required>
+        <button id="submit" type="submit">Générer le code</button>
+      </form>
+
+      <div id="result" class="result hidden" aria-live="polite">
+        <p class="muted">Ton code de liaison</p>
+        <div id="code" class="code">--------</div>
+        <p>Expiration de l’affichage dans <strong id="countdown">60</strong> s</p>
+        <p class="hint">Sur WhatsApp : Appareils connectés → Connecter un appareil → Connecter avec un numéro de téléphone.</p>
+      </div>
+      <p id="error" class="error" role="alert"></p>
+    </section>
+    <footer>Utilise uniquement ton propre compte WhatsApp. Ne partage jamais ton code de liaison.</footer>
+  </main>
+  <script src="/script.js"></script>
+</body>
+</html>
